@@ -746,7 +746,7 @@ However, with GCC, these variables will be ignored when cross-compiling. In that
 
 ### run result object
 
-This object encapsulates the result of trying to compile and run a sample piece of code with [`compiler.run()`](#compiler-object). It has the following methods:
+This object encapsulates the result of trying to compile and run a sample piece of code with [`compiler.run()`](#compiler-object) or [`run_command()`](#run_command). It has the following methods:
 
 - `compiled()` if true, the compilation succeeded, if false it did not and the other methods return unspecified data
 - `returncode()` the return code of executing the compiled binary
@@ -755,7 +755,7 @@ This object encapsulates the result of trying to compile and run a sample piece 
 
 ### configuration data object
 
-This object is returned by [`configuration_data`](#configuration_data) and encapsulates configuration values to be used for generating configuration files. A more in-depth description can be found in the [the configuration wiki page](Configuration) It has three methods:
+This object is returned by [`configuration_data()`](#configuration_data) and encapsulates configuration values to be used for generating configuration files. A more in-depth description can be found in the [the configuration wiki page](Configuration) It has three methods:
 
  - `set(varname, value)`, sets a variable to a given value
  - `set10(varname, boolean_value)` is the same as above but the value is either `true` or `false` and will be written as 1 or 0, respectively
@@ -767,7 +767,7 @@ They all take the `description` keyword that will be written in the result file.
 
 ### dependency object
 
-This object is returned by [`dependency`](#dependency) and contains an external dependency with the following methods:
+This object is returned by [`dependency()`](#dependency) and contains an external dependency with the following methods:
 
  - `found()` which returns whether the dependency was found
  - `type_name()` which returns a string describing the type of the dependency, the most common values are `internal` for deps created with `declare_dependencies` and `pkgconfig` for system dependencies obtained with Pkg-config.
@@ -776,7 +776,7 @@ This object is returned by [`dependency`](#dependency) and contains an external 
 
 ### external program object
 
-This object is returned by [`find_program`](#find_program) and contains an external (i.e. not built as part of this project) program and has the following methods:
+This object is returned by [`find_program()`](#find_program) and contains an external (i.e. not built as part of this project) program and has the following methods:
 
 - `found()` which returns whether the executable was found
 - `path()` which returns an array pointing to the executable (this is an array as opposed to a string because the program might be `['python', 'foo.py']`, for example)
@@ -791,17 +791,17 @@ This object is returned by [`environment()`](#environment) and stores detailed i
 
 ### external library object
 
-This object is returned by [`find_library`](#find_library) and contains an external (i.e. not built as part of this project) library. This object has only one method, `found`, which returns whether the library was found.
+This object is returned by [`find_library()`](#find_library) and contains an external (i.e. not built as part of this project) library. This object has only one method, `found`, which returns whether the library was found.
 
 ### generator object
 
-This object is returned by [`generator`](#generator) and contains a generator that is used to transform files from one type to another by an executable (e.g. `idl` files into source code and headers).
+This object is returned by [`generator()`](#generator) and contains a generator that is used to transform files from one type to another by an executable (e.g. `idl` files into source code and headers).
 
 - `process(list_of_files)` takes a list of files, causes them to be processed and returns an object containing the result which can then, for example, be passed into a build target definition. The keyword argument `extra_args`, if specified, will be used to replace an entry `@EXTRA_ARGS@` in the argument list.
 
 ### subproject object
 
-This object is returned by [`subproject`](#subproject) and is an opaque object representing it.
+This object is returned by [`subproject()`](#subproject) and is an opaque object representing it.
 
 - `get_variable(name)` fetches the specified variable from inside the subproject. This is useful to, for instance, get a [declared dependency](#declare_dependency) from the subproject.
 
