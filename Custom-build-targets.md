@@ -8,7 +8,7 @@ outfile = 'output.bin'
 
 mytarget = custom_target('targetname',
   output : 'output.bin',
-  input : 'source_code.txt'
+  input : 'source_code.txt',
   command : [comp, '@INPUT@', '@OUTPUT@'],
   install : true,
   install_dir : 'subdir')
