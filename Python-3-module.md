@@ -12,6 +12,18 @@ Creates a `shared_module` target that is named according to the naming conventio
 
 *Added 0.38.0*
 
+## language_version
+
+Returns a string with the Python language version such as `3.5`.
+
+*Added 0.40.0*
+
+## sysconfig_path
+
+Returns the Python sysconfig path without prefix, such as `lib/python3.6/site-packages`.
+
+*Added 0.40.0*
+
 ---
 
 Back to [[module reference|Module reference]].
