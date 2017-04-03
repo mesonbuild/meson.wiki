@@ -21,6 +21,14 @@ There is now a VS2017 backend (`--backend=vs2017`) as well as a generic VS backe
 
 Added a new option `wrap-mode` that can be toggled to prevent Meson from downloading dependency projects. Attempting to do so will cause an error. This is useful for distro packagers and other cases where you must explicitly enforce that nothing is downloaded from the net during configuration or build.
 
+# Overriding options per target
+
+Build targets got a new keyword argument `override_options` that can be used to override system options. As an example if you have a target that you know can't be built with `-Werror` enabled you can override the value of the option like this:
+
+    executable('foo', 'foo.c', override_options : ['werror=false'])
+
+Note that this does not affect project options, only those options that come from Meson (language standards, unity builds etc).
+
 ## More
 
 Add here as they are merged to master.
