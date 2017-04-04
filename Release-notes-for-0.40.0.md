@@ -29,6 +29,14 @@ Build targets got a new keyword argument `override_options` that can be used to 
 
 Note that this does not affect project options, only those options that come from Meson (language standards, unity builds etc).
 
+# Compiler object get define
+
+Compiler objects got a new method `get_define()` that returns the given preprocessor symbol as a string.
+
+    cc = meson.get_compiler('c')
+    one = cc.get_define('__linux__') # returns '1' on Linux hosts
+
+
 ## More
 
 Add here as they are merged to master.
