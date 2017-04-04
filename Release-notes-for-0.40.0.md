@@ -10,8 +10,10 @@ This has been possible with the Ninja backend for a long time but now the Visual
 
 This method can be used to evaluate the value of an expression. As an example:
 
-    cc = meson.get_compiler('c')
-    two = cc.compute_int('1 + 1') # A very slow way of adding two numbers.
+```meson
+cc = meson.get_compiler('c')
+two = cc.compute_int('1 + 1') # A very slow way of adding two numbers.
+```
 
 ## Visual Studio 2017 support
 
@@ -25,7 +27,9 @@ Added a new option `wrap-mode` that can be toggled to prevent Meson from downloa
 
 Build targets got a new keyword argument `override_options` that can be used to override system options. As an example if you have a target that you know can't be built with `-Werror` enabled you can override the value of the option like this:
 
-    executable('foo', 'foo.c', override_options : ['werror=false'])
+```meson
+executable('foo', 'foo.c', override_options : ['werror=false'])
+```
 
 Note that this does not affect project options, only those options that come from Meson (language standards, unity builds etc).
 
@@ -33,9 +37,10 @@ Note that this does not affect project options, only those options that come fro
 
 Compiler objects got a new method `get_define()` that returns the given preprocessor symbol as a string.
 
-    cc = meson.get_compiler('c')
-    one = cc.get_define('__linux__') # returns '1' on Linux hosts
-
+```meson
+cc = meson.get_compiler('c')
+one = cc.get_define('__linux__') # returns '1' on Linux hosts
+```
 
 ## More
 
