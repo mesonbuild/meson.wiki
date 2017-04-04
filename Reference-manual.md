@@ -610,7 +610,6 @@ Defines an unit test. Takes two positional arguments, the first is the name of t
 - `env` environment variables to set, such as `['NAME1=value1', 'NAME2=value2']`, or an [`environment()` object](#environment-object) which allows more sophisticated environment juggling
 - `is_parallel` when false, specifies that no other test must be running at the same time as this test
 - `should_fail` when true the test is considered passed if the executable returns a non-zero return value (i.e. reports an error)
-- `valgrind_args` if the test is run under Valgrind, pass these arguments to Valgrind (and not to the executable itself)
 - `timeout` the amount of seconds the test is allowed to run, a test that exceeds its time limit is always considered failed, defaults to 30 seconds
 - `workdir` absolute path that will be used as the working directory for the test
 
@@ -730,6 +729,7 @@ This object is returned by [`meson.get_compiler(lang)`](#meson-object). It repre
 - `first_supported_argument(list_of_strings)`, given a list of strings, returns the first argument that passes the `has_argument` test above or an empty array if none pass
 - `symbols_have_underscore_prefix()` returns `true` if the C symbol mangling is one underscore (`_`) prefixed to the symbol, available since 0.37.0
 - `compute_int(expr, ...')` computes the value of the given expression (as an example `1 + 2`). When cross compiling this is evaluated with an iterative algorithm, you can specify keyword arguments `low` (defaults to -1024), `high` (defaults to 1024) and `guess` to specify max and min values for the search and the value to try first.
+- `get_define(definename)` returns the given preprocessor symbol's value as a string or empty string if it is not defined
 
 The following keyword arguments can be used:
 
