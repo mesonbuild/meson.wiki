@@ -780,7 +780,7 @@ This object is returned by [`dependency()`](#dependency) and contains an externa
 This object is returned by [`find_program()`](#find_program) and contains an external (i.e. not built as part of this project) program and has the following methods:
 
 - `found()` which returns whether the executable was found
-- `path()` which returns an array pointing to the executable (this is an array as opposed to a string because the program might be `['python', 'foo.py']`, for example)
+- `path()` which returns the full path to the program (script or executable). **Backwards-compatibility note:** prior to *0.38.0*, for scripts this would return an array with an interpreter as the first element and the script as the second element.
 
 ### environment object
 
