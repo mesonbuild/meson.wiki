@@ -20,7 +20,9 @@ Custom targets can take zero or more input files and use them to generate one or
 gen_src = custom_target('gen-output,
                         input : ['somefile1.c', 'file2.c']
                         output : ['out.c', 'out.h']
-                        command : [mycomp, '@INPUT@', '--c-out', '@OUTPUT0@', '--h-out', '@OUTPUT1@'])
+                        command : [mycomp, '@INPUT@',
+                                   '--c-out', '@OUTPUT0@',
+                                   '--h-out', '@OUTPUT1@'])
 ```
 
 Then you just put that in your program and you're done.
