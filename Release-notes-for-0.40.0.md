@@ -42,6 +42,10 @@ cc = meson.get_compiler('c')
 one = cc.get_define('__linux__') # returns '1' on Linux hosts
 ```
 
+# Cygwin support
+
+Meson now works under Cygwin and we have added it to our CI test matrix.
+
 ## More
 
 Add here as they are merged to master.
