@@ -46,6 +46,16 @@ one = cc.get_define('__linux__') # returns '1' on Linux hosts
 
 Meson now works under Cygwin and we have added it to our CI test matrix.
 
+# Multiple install directories
+
+Some build targets produce many output files. Previously it was only possible to install all of them in the same directory, but now you can install each output in its own directory like this:
+
+    custom_target('two_out',
+      output : ['diff.h', 'diff.sh'],
+      command : [creator, '@OUTDIR@'],
+      install : true,
+      install_dir : ['dir1', 'dir2'])
+
 ## More
 
 Add here as they are merged to master.
