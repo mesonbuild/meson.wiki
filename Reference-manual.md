@@ -470,7 +470,7 @@ install_headers('common.h', 'proj/kola.h', install_dir : 'cust', subdir : 'mypro
 
     void install_man(list_of_manpages, ...)
 
-Installs the specified man files from the source tree into system's man directory during the install step. This directory can be overridden by specifying it with the `install_dir` keyword argument.
+Installs the specified man files from the source tree into system's man directory during the install step. This directory can be overridden by specifying it with the `install_dir` keyword argument. All man pages are compressed during installation and installed with a `.gz` suffix.
 
 ### install_subdir
 
