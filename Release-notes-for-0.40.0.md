@@ -56,6 +56,12 @@ Some build targets produce many output files. Previously it was only possible to
       install : true,
       install_dir : ['dir1', 'dir2'])
 
+# Can specify method of obtaining dependencies
+
+Some dependencies have many ways of being provided. As an example Qt can either be detected via `pkg-config` or `qmake`. Until now Meson has had a heuristic for selecting which method to choose but sometimes it does the wrong thing. This can now be overridden with the `method` keyword like this:
+
+    qt5_dep = dependency('qt5', modules : 'core', method : 'qmake')
+
 ## More
 
 Add here as they are merged to master.
