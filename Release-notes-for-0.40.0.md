@@ -70,6 +70,10 @@ The default behaviour of static libraries is to discard all symbols that are not
 
 Note that Visual Studio compilers only support this functionality on VS 2015 and newer.
 
+# Unity builds only for subprojects
+
+Up until now unity builds were either done for every target or none of them. Now unity builds can be specified to be enabled only for subprojects, which change seldom, and not for the master project, which changes a lot. This is enabled by setting the `unity` option to `subprojects`.
+
 ## More
 
 Add here as they are merged to master.
