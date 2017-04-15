@@ -214,7 +214,7 @@ The list of strings passed to the `command` kwarg accept the following special s
 
     dependency_object declare_dependency(...)
 
-This function returns a [dependency object](#dependency-object) that behaves like the return value of [`dependency`](#dependency) but is internal to the current build. The main use case for this is in subprojects. This allows a subproject to easily specify how it should be used. This makes it interchangeable with the same dependency that is provided externally by the system. This function has three keyword arguments.
+This function returns a [dependency object](#dependency-object) that behaves like the return value of [`dependency`](#dependency) but is internal to the current build. The main use case for this is in subprojects. This allows a subproject to easily specify how it should be used. This makes it interchangeable with the same dependency that is provided externally by the system. This function has the following keyword arguments.
 
   - `include_directories`, the directories to add to header search path
   - `link_with`, libraries to link against
@@ -271,6 +271,7 @@ With the Ninja backend, Meson will create a build-time [order-only dependency](h
 Executable supports the following keyword arguments. Note that just like the positional arguments above, these keyword arguments can also be passed to [shared and static libraries](#library).
 
 - `link_with`, one or more shared or static libraries (built by this project) that this target should be linked with
+- `link_whole` links all contents of the given static libraries whether they are used by not, equivalent to the `-Wl,--whole-archive` argument flag of GCC, available since 0.40.0
 - `<languagename>_pch` precompiled header file to use for the given language
 - `<languagename>_args` compiler flags to use for the given language; eg: `cpp_args` for C++
 - `link_args` flags to use during linking. You can use unix-style flags here for all platforms.
