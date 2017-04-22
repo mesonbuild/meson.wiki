@@ -1,5 +1,3 @@
-**Preliminary, 0.40.0 has not been released yet**
-
 # New features
 
 ## Outputs of generators can be used in custom targets in the VS backend
@@ -87,7 +85,3 @@ Note that Visual Studio compilers only support this functionality on VS 2015 and
 # Unity builds only for subprojects
 
 Up until now unity builds were either done for every target or none of them. Now unity builds can be specified to be enabled only for subprojects, which change seldom, and not for the master project, which changes a lot. This is enabled by setting the `unity` option to `subprojects`.
-
-## More
-
-Add here as they are merged to master.
