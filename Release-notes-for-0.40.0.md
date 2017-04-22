@@ -48,13 +48,27 @@ Meson now works under Cygwin and we have added it to our CI test matrix.
 
 # Multiple install directories
 
-Some build targets produce many output files. Previously it was only possible to install all of them in the same directory, but now you can install each output in its own directory like this:
+Custom targets can produce many output files. Previously it was only possible to install all of them in the same directory, but now you can install each output in its own directory like this:
 
-    custom_target('two_out',
-      output : ['diff.h', 'diff.sh'],
-      command : [creator, '@OUTDIR@'],
-      install : true,
-      install_dir : ['dir1', 'dir2'])
+```meson
+custom_target('two_out',
+  output : ['diff.h', 'diff.sh'],
+  command : [creator, '@OUTDIR@'],
+  install : true,
+  install_dir : ['dir1', 'dir2'])
+```
+
+For backwards compatibility and for conciseness, if you only specify one directory all outputs will be installed into it.
+
+The same feature is also available for Vala build targets. For instance, to install a shared library built by valac, the generated header, and the generated vapi (respectively) into the default locations, you can do:
+
+```meson
+shared_library('valalib', 'mylib.vala',
+  install : true,
+  install_dir : [true, true, true])
+```
+
+To install any of the three in a custom directory, just pass it as a string instead of `true`. To not install it, pass `false`. You can also pass a single string (as before) and it will cause only the library to be installed, so this is a backwards-compatible change.
 
 # Can specify method of obtaining dependencies
 
