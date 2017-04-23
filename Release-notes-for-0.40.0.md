@@ -72,13 +72,17 @@ To install any of the three in a custom directory, just pass it as a string inst
 
 Some dependencies have many ways of being provided. As an example Qt can either be detected via `pkg-config` or `qmake`. Until now Meson has had a heuristic for selecting which method to choose but sometimes it does the wrong thing. This can now be overridden with the `method` keyword like this:
 
-    qt5_dep = dependency('qt5', modules : 'core', method : 'qmake')
+```meson
+qt5_dep = dependency('qt5', modules : 'core', method : 'qmake')
+```
 
 # Link whole contents of static libraries
 
 The default behaviour of static libraries is to discard all symbols that are not not directly referenced. This may lead to exported symbols being lost. Most compilers support "whole archive" linking that includes all symbols and code of a given static library. This is exposed with the `link_whole` keyword.
 
-    shared_library('foo', 'foo.c', link_whole : some_static_library)
+```meson
+shared_library('foo', 'foo.c', link_whole : some_static_library)
+```
 
 Note that Visual Studio compilers only support this functionality on VS 2015 and newer.
 
