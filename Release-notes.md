@@ -4,4 +4,5 @@
    - [Bugs fixed in 0.38.1](https://github.com/mesonbuild/meson/milestone/10?closed=1)
  - [Release notes for 0.39.0](Release-notes-for-0.39.0)
    - [Bugs fixed in 0.39.1](https://github.com/mesonbuild/meson/milestone/13?closed=1)
- - [Release notes for 0.40.0](Release-notes-for-0.40.0) (unreleased)
+ - [Release notes for 0.40.0](Release-notes-for-0.40.0)
+
