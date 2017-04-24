@@ -21,7 +21,7 @@ There is now a VS2017 backend (`--backend=vs2017`) as well as a generic VS backe
 
 Added a new option `wrap-mode` that can be toggled to prevent Meson from downloading dependency projects. Attempting to do so will cause an error. This is useful for distro packagers and other cases where you must explicitly enforce that nothing is downloaded from the net during configuration or build.
 
-# Overriding options per target
+## Overriding options per target
 
 Build targets got a new keyword argument `override_options` that can be used to override system options. As an example if you have a target that you know can't be built with `-Werror` enabled you can override the value of the option like this:
 
@@ -31,7 +31,7 @@ executable('foo', 'foo.c', override_options : ['werror=false'])
 
 Note that this does not affect project options, only those options that come from Meson (language standards, unity builds etc).
 
-# Compiler object get define
+## Compiler object get define
 
 Compiler objects got a new method `get_define()` that returns the given preprocessor symbol as a string.
 
@@ -40,11 +40,11 @@ cc = meson.get_compiler('c')
 one = cc.get_define('__linux__') # returns '1' on Linux hosts
 ```
 
-# Cygwin support
+## Cygwin support
 
 Meson now works under Cygwin and we have added it to our CI test matrix.
 
-# Multiple install directories
+## Multiple install directories
 
 Custom targets can produce many output files. Previously it was only possible to install all of them in the same directory, but now you can install each output in its own directory like this:
 
@@ -68,7 +68,7 @@ shared_library('valalib', 'mylib.vala',
 
 To install any of the three in a custom directory, just pass it as a string instead of `true`. To not install it, pass `false`. You can also pass a single string (as before) and it will cause only the library to be installed, so this is a backwards-compatible change.
 
-# Can specify method of obtaining dependencies
+## Can specify method of obtaining dependencies
 
 Some dependencies have many ways of being provided. As an example Qt can either be detected via `pkg-config` or `qmake`. Until now Meson has had a heuristic for selecting which method to choose but sometimes it does the wrong thing. This can now be overridden with the `method` keyword like this:
 
@@ -76,7 +76,7 @@ Some dependencies have many ways of being provided. As an example Qt can either 
 qt5_dep = dependency('qt5', modules : 'core', method : 'qmake')
 ```
 
-# Link whole contents of static libraries
+## Link whole contents of static libraries
 
 The default behaviour of static libraries is to discard all symbols that are not not directly referenced. This may lead to exported symbols being lost. Most compilers support "whole archive" linking that includes all symbols and code of a given static library. This is exposed with the `link_whole` keyword.
 
@@ -86,11 +86,11 @@ shared_library('foo', 'foo.c', link_whole : some_static_library)
 
 Note that Visual Studio compilers only support this functionality on VS 2015 and newer.
 
-# Unity builds only for subprojects
+## Unity builds only for subprojects
 
 Up until now unity builds were either done for every target or none of them. Now unity builds can be specified to be enabled only for subprojects, which change seldom, and not for the master project, which changes a lot. This is enabled by setting the `unity` option to `subprojects`.
 
-# Running `mesonintrospect` from scripts
+## Running `mesonintrospect` from scripts
 
 Meson now sets the `MESONINTROSPECT` environment variable in addition to `MESON_SOURCE_ROOT` and other variables when running scripts. It is guaranteed to point to the correct `mesonintrospect` script, which is important when running meson uninstalled from git or when your `PATH`s may not be set up correctly.
 
