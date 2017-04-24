@@ -90,6 +90,10 @@ shared_library('foo', 'foo.c', link_whole : some_static_library)
 
 Note that Visual Studio compilers only support this functionality on VS 2015 and newer.
 
+## Improved valgrind dependency support
+
+Everyone who compiles with valgrind support is supposed to only use the headers and not link to the valgrind libraries. Earlier, using `dependency('valgrind')` in your targets would result in them linking to it and getting linker errors because valgrind ships non-PIC static libraries. The new dependency type ensures that your targets won't do that.
+
 ## Unity builds only for subprojects
 
 Up until now unity builds were either done for every target or none of them. Now unity builds can be specified to be enabled only for subprojects, which change seldom, and not for the master project, which changes a lot. This is enabled by setting the `unity` option to `subprojects`.
