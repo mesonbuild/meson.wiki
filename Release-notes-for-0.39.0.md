@@ -1,9 +1,6 @@
-The 0.39.0 release turned out to consist almost entirely of bug fixes and minor polishes.
+# Meson documentation has moved
 
-# New features
+All documentation is now on the [main web site](http://mesonbuild.com).
 
-## Extra arguments for tests
-
-The Meson test executable allows specifying extra command line arguments to pass to test executables.
-
-    mesontest --test-args=--more-debug-info currenttest
+This page should be at [this
+addess](http://mesonbuild.com/Release-notes-for-0.39.0.html).

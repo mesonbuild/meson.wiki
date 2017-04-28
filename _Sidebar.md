@@ -1,14 +1,6 @@
-## Quick References
+# Meson documentation has moved
 
-* [Functions](Reference-manual)
-* [Options](Build-options)
-* [Configuration](Configuration)
-* [Dependencies](Dependencies)
-* [Tests](Unit-tests)
-* [Syntax](Syntax)
+All documentation is now on the [main web site](http://mesonbuild.com).
 
-### [Modules](https://github.com/mesonbuild/meson/wiki/Module-reference)
-
-* [gnome](gnome-module)
-* [i18n](i18n-module)
-* [pkgconfig](Pkgconfig-module)
+This page should be at [this
+addess](http://mesonbuild.com/_Sidebar.html).

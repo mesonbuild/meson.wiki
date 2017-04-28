@@ -1,12 +1,6 @@
-The RPM module can be used to create a sample rpm spec file for a Meson project. It autodetects installed files, dependencies and so on. Using it is very simple. At the very end of your Meson project (that is, the end of your toplevel `meson.build` file) add these two lines.
+# Meson documentation has moved
 
-```meson
-rpm = import('rpm')
-rpm.generate_spec_template()
-```
+All documentation is now on the [main web site](http://mesonbuild.com).
 
-Run Meson once on your code and the template will be written in your build directory. Then remove the two lines above and manually edit the template to add missing information. After this it is ready for use.
-
----
-
-Back to [module reference](Module reference).
+This page should be at [this
+addess](http://mesonbuild.com/RPM-module.html).

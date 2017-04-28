@@ -1,1 +1,6 @@
-This page has [moved](howtox).
+# Meson documentation has moved
+
+All documentation is now on the [main web site](http://mesonbuild.com).
+
+This page should be at [this
+addess](http://mesonbuild.com/Cheat-sheet.html).

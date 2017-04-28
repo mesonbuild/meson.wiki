@@ -1,21 +1,6 @@
-[Pkg-config](https://en.wikipedia.org/wiki/Pkg-config) is a way for shared libraries to declare the compiler flags needed to use them. There are two different ways of generating Pkg-config files in Meson. The first way is to build them manually with the `configure_files` command. The second way is to use Meson's built in Pkg-config file generator. The difference between the two is that the latter is very simple and meant for basic use cases. The former should be used when you need to provide a more customised solution.
+# Meson documentation has moved
 
-In this document we describe the simple generator approach. It is used in the following way.
+All documentation is now on the [main web site](http://mesonbuild.com).
 
-```meson
-pkg = import('pkgconfig')
-libs = ...     # the library/libraries users need to link against
-h = ['.', ...] # subdirectories of ${prefix}/${includedir} to add to header path
-pkg.generate(libraries : libs,
-             subdirs : h,
-             version : '1.0',
-             name : 'libsimple',
-             filebase : 'simple',
-             description : 'A simple demo library.')
-```
-
-This causes a file called `simple.pc` to be created and placed into the install directory during the install phase.
-
----
-
-[Back to index](Manual).
+This page should be at [this
+addess](http://mesonbuild.com/Pkg-config-files.html).

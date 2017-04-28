@@ -1,4 +1,6 @@
-This page lists experiments comparing build performance between Meson and other build systems.
+# Meson documentation has moved
 
-- [Simple comparison](Simple-comparison)
-- [ARM performance test](ARM-performance-test)
+All documentation is now on the [main web site](http://mesonbuild.com).
+
+This page should be at [this
+addess](http://mesonbuild.com/Performance-comparison.html).

@@ -1,23 +1,6 @@
-Compiling Java applications
-==
+# Meson documentation has moved
 
-Meson has experimental support for compiling Java programs. The basic syntax consists of only one function and would be used like this:
+All documentation is now on the [main web site](http://mesonbuild.com).
 
-```meson
-project('javaprog', 'java')
-
-myjar = jar('mything', 'com/example/Prog.java',
-            main_class : 'com.example.Prog')
-
-test('javatest', myjar)
-```
-
-However note that Meson places limitations on how you lay out your code.
-
-* all Java files for a jar must be under the subdirectory the jar definition is in
-* all Java files must be in paths specified by their package, e.g. a class called `com.example.Something` must be in a Java file situated at `com/example/Something.java`.
-* Meson only deals with jar files, you cannot poke individual class files (unless you do so manually)
-
----
-
-[Back to index](Manual)
+This page should be at [this
+addess](http://mesonbuild.com/Java.html).

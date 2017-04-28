@@ -1,10 +1,6 @@
-This module provides functionality used to build applications for Windows.
+# Meson documentation has moved
 
-## Methods
+All documentation is now on the [main web site](http://mesonbuild.com).
 
-### compile_resources
-
-Compiles Windows `rc` files specified in the positional arguments. Returns an opaque object that you put in the list of sources for the target you want to have the resources in. This method has the followiong keyword argument.
-
- - `args` lists extra arguments to pass to the resource compiler
- - `include_directories` which does the same thing as it does on target declarations: specifies header search directories
+This page should be at [this
+addess](http://mesonbuild.com/Windows-module.html).

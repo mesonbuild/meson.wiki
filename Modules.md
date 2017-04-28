@@ -1,17 +1,6 @@
-In addition to core language features, Meson also provides a module system aimed at providing helper methods for common build operations. Using modules is simple, first you import them:
+# Meson documentation has moved
 
-```meson
-mymod = import('somemodule')
-```
+All documentation is now on the [main web site](http://mesonbuild.com).
 
-After this you can use the returned object to use the functionality provided:
-
-```meson
-mymod.do_something('text argument')
-```
-
-The list of modules and their functionality is available on [this page](Module-reference).
-
----
-
-[Back to index](Manual).
+This page should be at [this
+addess](http://mesonbuild.com/Modules.html).

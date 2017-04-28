@@ -1,16 +1,6 @@
-Meson has a very simple notational shorthand for enabling thread support on your build targets. First you obtain the thread dependency object like this:
+# Meson documentation has moved
 
-```meson
-thread_dep = dependency('threads')
-```
+All documentation is now on the [main web site](http://mesonbuild.com).
 
-And then you just use it in a target like this:
-
-```meson
-executable('threadedprogram', ...
-  dependencies : thread_dep)
-```
-
----
-
-[Back to index](Manual).
+This page should be at [this
+addess](http://mesonbuild.com/Threads.html).

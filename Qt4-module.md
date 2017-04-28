@@ -1,5 +1,6 @@
-This module provides support for Qt4's `moc`, `uic` and `rcc` tools. It is used identically to the [[Qt 5 module|Qt5 module]].
+# Meson documentation has moved
 
----
+All documentation is now on the [main web site](http://mesonbuild.com).
 
-Back to [[module reference|Module reference]].
+This page should be at [this
+addess](http://mesonbuild.com/Qt4-module.html).

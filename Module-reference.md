@@ -1,10 +1,6 @@
-Meson has a selection of modules to make common requirements easy to use. Modules can be thought of like the standard library of a programming language. Currently Meson provides the following modules.
+# Meson documentation has moved
 
-* [[Gnome|Gnome module]]
-* [[i18n|i18n module]]
-* [[Qt4|Qt4 module]]
-* [[Qt5|Qt5 module]]
-* [[Pkgconfig|Pkgconfig module]]
-* [[Python3|Python 3 module]]
-* [[RPM|RPM module]]
-* [[Windows|Windows module]]
+All documentation is now on the [main web site](http://mesonbuild.com).
+
+This page should be at [this
+addess](http://mesonbuild.com/Module-reference.html).
