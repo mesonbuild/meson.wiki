@@ -3,4 +3,4 @@
 All documentation is now on the [main web site](http://mesonbuild.com).
 
 This page should be at [this
-address](http://mesonbuild.com/Release-notes-for-0.37.0.html).
+address](http://mesonbuild.com/Release-notes-for-0-37-0.html).
