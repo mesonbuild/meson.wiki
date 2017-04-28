@@ -3,4 +3,4 @@
 All documentation is now on the [main web site](http://mesonbuild.com).
 
 This page should be at [this
-addess](http://mesonbuild.com/Continuous-Integration.html).
+address](http://mesonbuild.com/Continuous-Integration.html).

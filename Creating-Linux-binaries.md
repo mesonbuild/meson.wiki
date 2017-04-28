@@ -3,4 +3,4 @@
 All documentation is now on the [main web site](http://mesonbuild.com).
 
 This page should be at [this
-addess](http://mesonbuild.com/Creating-Linux-binaries.html).
+address](http://mesonbuild.com/Creating-Linux-binaries.html).

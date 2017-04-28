@@ -3,4 +3,4 @@
 All documentation is now on the [main web site](http://mesonbuild.com).
 
 This page should be at [this
-addess](http://mesonbuild.com/Python-3-module.html).
+address](http://mesonbuild.com/Python-3-module.html).
